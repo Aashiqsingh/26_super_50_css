@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        height: 300px;
+        width: 300px;
+        background-image: url('https://academy.allaboutbirds.org/wp-content/uploads/2015/07/Painted_Bunting_male_Birdhsare_Tim_Hopwood.jpg');
+        background-size: cover;
+    }
+
+    .box::before{
+        content: '';
+        position: absolute;
+        height: 300px;
+        width: 300px;
+        background-color: rgba(255, 68, 0, 0.621);
+        /* background-image: url('https://media.licdn.com/dms/image/v2/D4D03AQHkULwzSw4h5w/profile-displayphoto-scale_200_200/B4DZvqsbyVHgAY-/0/1769169076250?e=2147483647&v=beta&t=8_0txsZKVVElqwFFKr50xZmsvl865-BVx0IXAuEP88M');
+        background-size: cover;
+
+        opacity: 0.3; */
+        transition: 1s;
+        right: 972px;
+    }
+    .box:hover::before{
+        height: 0;
+        width: 0;
+        transition: 1s;
+    }
+</style>
+<body>
+    
+    <div class="box">
+
+    </div>
+
+
+</body>
+</html>
