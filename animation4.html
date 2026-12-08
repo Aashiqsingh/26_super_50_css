@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background: url('https://static.vecteezy.com/system/resources/thumbnails/023/986/382/small/horizontal-view-of-asphalt-road-in-thailand-background-empty-land-and-side-eucalyptus-forest-under-the-blue-sky-free-photo.jpg');
+        background-size: 1300px 560px;
+
+    }
+    .left img{
+        height: 150px;
+        width: 200px;
+        position: absolute;
+        bottom: 30px;
+        left: 0;
+
+        animation-name: left;
+        animation-duration: 1.5s;
+        animation-fill-mode: forwards;
+        animation-timing-function: linear;
+
+    }
+    @keyframes left{
+        0%{
+            left: 0;
+            bottom: 30px;
+        }
+        100%{
+            left: 460px;
+            bottom: 30px;
+        }
+    }
+    .right img{
+        height: 170px;
+        width: 200px;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        
+        animation-name: right;
+        animation-duration: 1.5s;
+        animation-fill-mode: forwards;
+        animation-timing-function: linear;
+    }
+    @keyframes right{
+        0%{
+            right: 0;
+            bottom: 0;
+        }
+        100%{
+            right: 460px;
+            bottom: 0;
+        }
+    }
+    .boom img{
+        height: 1px;
+        width: 1px;
+
+        position: absolute;
+        bottom: 70px;
+        left: 630px;
+
+        animation-name: boom;
+        animation-duration: 2s;
+        animation-delay: 1.45s;
+        animation-fill-mode: forwards;
+    }
+    @keyframes boom{
+        0%{
+            transform: scale(0);
+        }
+        100%{
+            transform: scale(150);
+        }
+    }
+</style>
+<body>
+    
+
+    <div class="left">
+        <img src="https://cdn.pixabay.com/animation/2024/10/25/13/15/13-15-04-397_512.gif" alt="">
+    </div>
+
+    <div class="right">
+        <!-- <img src="https://cdn.pixabay.com/animation/2023/03/26/11/12/11-12-37-996_512.gif" alt=""> -->
+         <img src="https://citizentoursandtravels.co.in/images/car.gif" alt="">
+    </div>
+
+    <div class="boom">
+        <img src="https://www.onlygfx.com/wp-content/uploads/2017/06/comic-boom-explosion-2-7.png" alt="">
+    </div>
+
+</body>
+</html>
