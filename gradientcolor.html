@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        height: 400px;
+        width: 400px;
+        /* transform: scale(10); */
+        margin: 100px 400px;
+        /* height: 200px;
+        width: 200px; */
+        /* background-color: red;
+        background-color: blue , green; */
+
+        /* border: 6px dotted black; */
+/* 
+        background: linear-gradient(red , green , blue , yellow);
+        background: linear-gradient(to left , red , green , blue , yellow);
+        background: linear-gradient(to left top , red , green , blue , yellow);
+
+        background: linear-gradient(to right top , red 10%, green 20%, blue 30%, yellow 40%); */
+
+
+        /* background: repeating-linear-gradient(to left top ,yellow, red 10%, green 20%, blue 30%, yellow 40% ); */
+
+        background-image: radial-gradient(red 10%, green 20%, blue 30%, yellow 40%);
+        background-image: repeating-radial-gradient(yellow,red 10%, green 20%, blue 30%,orange 40%,pink 50% , brown 60%, yellow 70%);
+
+
+        animation-name: circle;
+        animation-duration: 2s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+
+        border-radius: 50%;
+
+    }
+    @keyframes circle{
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform: rotate(360deg);
+            transform: scale(15);
+            /* height: 300px;
+            width: 300px; */
+        }
+    }
+</style>
+<body>
+    
+    <div class="box"></div>
+
+
+</body>
+</html>
