@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .main{
+        height: 400px;
+        /* height: 100vh; */
+        /* height: auto; */
+        /* height: 100%; */
+        width: 90%;
+        border: 5px solid grey;
+        margin: auto;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        background-color: red;
+    }
+    .logo>img{
+        height: 300px;
+        width: 300px;
+        border-radius: 10px;
+    }
+    .logo{
+        width: 30%;
+    }
+    .para{
+        width: 65%;
+        text-align: justify;
+        font-size: 20px;
+        color: white;
+    }
+
+
+    @media(max-width: 500px){
+        .main{
+            background-color: blue;
+            /* flex-direction: column; */
+            display: block;
+            height: auto;
+            padding: 10px;
+            border: 5px dashed yellow;
+        }
+        .logo{
+            width: 100%;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .logo img{
+            width: 95%;
+            border-radius: 30px;
+            border: 4px dotted white;
+        }
+        .para{
+            width: 100%;
+            font-size: 18px;
+        }
+    }
+
+
+    @media(min-width: 500px) and (max-width:900px)
+    {
+        .main{
+            background-color: teal;
+            display: block;
+            height: 100%;
+            padding: 10px;
+            border-radius: 20px;
+        }
+        .para{
+            width: 100%;
+        }
+        .logo{
+            text-align: center;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+        .logo img{
+            width: 80%;
+        }
+    }
+
+
+
+    @media(min-width : 900px)
+    {
+        .main{
+            background-color: skyblue;
+            justify-content: center;
+            gap: 50px;
+        }
+        .logo{
+            width: 30%;
+        }
+        .para{
+            width: 60%;
+            font-size: 20px;
+            color: black;
+        }
+    }
+
+</style>
+<body>
+
+    <div class="main">
+        <div class="logo">
+            <img src="https://aniportalimages.s3.amazonaws.com/media/details/HGFHJUGJU.jpg" alt="">
+        </div>
+        <div class="para">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam eveniet quis possimus saepe. Ut rerum molestias esse rem corrupti exercitationem dignissimos, temporibus impedit quod aperiam fugit eum eaque quisquam laudantium repellendus illum voluptatum natus, reiciendis commodi consectetur. Necessitatibus, iure obcaecati neque officiis cum eligendi alias totam at quia quae. Doloribus ea molestiae aliquam voluptate. Sint voluptatem, maxime perferendis totam, natus eveniet tenetur impedit soluta nisi consequatur consectetur! Delectus recusandae natus et in ullam libero accusantium vero minus sint! Suscipit necessitatibus id quibusdam laborum quisquam minus beatae voluptate nisi ipsa, nobis dolorem obcaecati ipsam! Totam optio, enim est id commodi explicabo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae doloribus dignissimos officiis. Itaque impedit cum pariatur, veritatis nemo saepe dolor eos repellat animi. Tenetur odio doloremque id mollitia ipsam cupiditate.
+        </div>
+    </div>
+
+    
+</body>
+</html>
